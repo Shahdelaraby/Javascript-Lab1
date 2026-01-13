@@ -1,0 +1,66 @@
+
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f2f4f6;
+}
+
+header {
+  background: #0f4f76;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header p {
+  opacity: 0.9;
+}
+
+.task-card {
+  background: white;
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.task-card h3 {
+  color: #0f4f76;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #0f4f76;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-right: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0f4f76;
+}
+
+.result {
+  margin-top: 12px;
+  padding: 10px;
+  background: #ecfeff;
+  
+  border-radius: 6px;
+  font-weight: bold;
+}

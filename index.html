@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Lab 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>JavaScript Lab 1</h1>
+  
+</header>
+
+<main>
+
+  <!-- 1 -->
+  <section class="task-card">
+    <h3>1️⃣ Check Variable Type</h3>
+    <input id="typeInput" placeholder="Enter any value">
+    <button onclick="handleGetType()">Check</button>
+    <div class="result" id="typeResult"></div>
+  </section>
+
+  <!-- 2 -->
+  <section class="task-card">
+    <h3>2️⃣ Arithmetic Operations</h3>
+    <input id="num1" type="number" placeholder="Number 1">
+    <input id="num2" type="number" placeholder="Number 2">
+    <button onclick="handleAdd()">Add</button>
+    <button onclick="handleSubtract()">Subtract</button>
+    <button onclick="handleMultiply()">Multiply</button>
+    <button onclick="handleDivide()">Divide</button>
+    <div class="result" id="mathResult"></div>
+  </section>
+
+  <!-- 3 -->
+  <section class="task-card">
+    <h3>3️⃣ Check NaN</h3>
+    <input id="nanInput" placeholder="Enter value">
+    <button onclick="handleNaN()">Check</button>
+    <div class="result" id="nanResult"></div>
+  </section>
+
+  <!-- 4 -->
+  <section class="task-card">
+    <h3>4️⃣ Even or Odd</h3>
+    <input id="evenInput" type="number" placeholder="Enter number">
+    <button onclick="handleEven()">Check</button>
+    <div class="result" id="evenResult"></div>
+  </section>
+
+  <!-- 5 -->
+  <section class="task-card">
+    <h3>5️⃣&6️⃣ String Operations</h3>
+    <input id="str1" placeholder="First string">
+    <input id="str2" placeholder="Second string">
+    <button onclick="handleConcat()">Concat</button>
+    <button onclick="handleUpper()">Uppercase First</button>
+    <div class="result" id="stringResult"></div>
+  </section>
+
+
+
+  <!-- 7 -->
+  <section class="task-card">
+    <h3>7️⃣ Character at Index</h3>
+    <input id="charStr" placeholder="Enter string">
+    <input id="charIndex" type="number" placeholder="Index">
+    <button onclick="handleCharAt()">Get Character</button>
+    <div class="result" id="charResult"></div>
+  </section>
+
+  <!-- 8 -->
+  <section class="task-card">
+    <h3>8️⃣ Greet</h3>
+    <input id="nameInput" placeholder="Enter name">
+    <button onclick="handleGreet()">Greet</button>
+    <div class="result" id="greetResult"></div>
+  </section>
+
+  <!-- 9 -->
+  <section class="task-card">
+    <h3>9️⃣ Null or Undefined</h3>
+    <input id="nullInput" placeholder="Enter value">
+    <button onclick="handleNull()">Check</button>
+    <div class="result" id="nullResult"></div>
+  </section>
+
+  <!-- 10 -->
+  <section class="task-card">
+    <h3>🔟 Random Number</h3>
+    <input id="min" type="number" placeholder="Min">
+    <input id="max" type="number" placeholder="Max">
+    <button onclick="handleRandom()">Generate</button>
+    <div class="result" id="randomResult"></div>
+  </section>
+
+  <!-- 11 -->
+  <section class="task-card">
+    <h3>1️⃣1️⃣ Check Number Value</h3>
+    <input id="checkNum" type="number" placeholder="Enter number">
+    <button onclick="handleCheckNumber()">Check</button>
+    <div class="result" id="checkResult"></div>
+  </section>
+
+  <!-- 12 -->
+  <section class="task-card">
+    <h3>1️⃣2️⃣ Safe Eval</h3>
+    <input id="expression" placeholder=" 5 + 3 * 2">
+    <button onclick="handleEval()">Evaluate</button>
+    <div class="result" id="evalResult"></div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
