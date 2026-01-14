@@ -21,7 +21,7 @@ function isValueNaN(value) {
 }
 
 function isEven(num) {
-  return num % 2 === 0;
+  return num % 2 === 0 ? "Even" : "Odd";
 }
 
 function concatStrings(str1, str2) {
@@ -104,33 +104,40 @@ function handleDivide() {
 
 // 3
 function handleNaN() {
-  const result = isValueNaN(nanInput.value);
+  const value = nanInput.value;
+  const result = isValueNaN(value); 
 
-  nanResult.textContent = result;
-  console.log(`isValueNaN(${nanInput.value}) =>`, result);
+  document.getElementById("nanResult").innerText = result; 
+  console.log(`isValueNaN(${value}) => ${result}`);
+
 }
 
 // 4
 function handleEven() {
-  const result = isEven(+evenInput.value);
+  const num = +evenInput.value;           
+  const result = isEven(num);   
 
-  evenResult.textContent = result;
-  console.log(`isEven(${evenInput.value}) =>`, result);
+  document.getElementById("evenResult").innerText = result;  
+  console.log(`isEven(${num}) => ${result}`);
+   
 }
 
+
 // 5
-function handleConcat() {
+function handleConcat5() {
   const result = concatStrings(str1.value, str2.value);
 
-  stringResult.textContent = result;
+  stringResult5.textContent = result;
   console.log(`concatStrings("${str1.value}", "${str2.value}") =>`, result);
 }
 
-function handleUpper() {
-  const result = toUpper(str1.value);
 
-  stringResult.textContent = result;
-  console.log(`toUpper("${str1.value}") =>`, result);
+//6
+function handleUpper6() {
+  const result = toUpper(str3.value);
+
+  stringResult6.textContent = result;
+  console.log(`toUpper("${str3.value}") =>`, result);
 }
 
 // 7
