@@ -18,4 +18,4 @@ It includes multiple JavaScript functions and exercises, such as:
 Live Demo
 
 You can see the project live here:  
-[View Demo](https://shahdelaraby.github.io/Javascript-Lab1/)
+(https://shahdelaraby.github.io/Javascript-Lab1/)
